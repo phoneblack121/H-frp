@@ -1,0 +1,15 @@
+# ====== Secret Words Library ======
+# Change the words however you like. Each line = word : hint
+# Anything after # is ignored (notes for you only)
+# The hint is optional; you can remove it along with the :
+
+cat : A small pet that says meow
+lion : The king of the jungle
+apple : A red or green fruit
+sun : It rises in the morning and lights the day
+moon : It appears in the sky at night
+car : A vehicle with four wheels
+school : A place where children go to learn
+sea : A lot of salty blue water
+rose : A beautiful flower with a sweet smell
+butterfly : A colorful insect with wings that flies
